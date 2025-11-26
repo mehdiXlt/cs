@@ -1,0 +1,132 @@
+/* Import Sora font from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap");
+
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set global font */
+body {
+  font-family: "Sora", sans-serif;
+  background-color: #f9fafb; /* light neutral background */
+  color: #111827; /* dark text */
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #2563eb; /* blue links */
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #1d4ed8; /* darker blue on hover */
+}
+
+/* Navigation */
+nav {
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Logos */
+.logo {
+  height: 40px;
+  margin: 1rem;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: rotate(15deg);
+}
+
+.react {
+  filter: drop-shadow(0 0 2px #61dafb);
+}
+
+/* Cards (for buttons and info boxes) */
+.card {
+  background: #ffffff;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Buttons */
+button {
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Read the docs section */
+.read-the-docs {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Center content */
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.sm\:p-8 {
+  padding: 2rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.space-y-8 > * + * {
+  margin-top: 2rem;
+}
+
+/* Headings */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}

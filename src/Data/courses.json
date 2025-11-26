@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Bootcamp - Full Stack Web Developer",
+    "description": "Devenez développeur full stack avec ce bootcamp complet.",
+    "duration": "16 weeks",
+    "frequency": "12 hours/week",
+    "image": "https://images.pexels.com/photos/2102416/pexels-photo-2102416.jpeg?_gl=1*sqcaj9*_ga*MTI5MjE0Nzc0OC4xNzYzNzU2NTg3*_ga_8JE65Q40S6*czE3NjM3NTY1ODYkbzEkZzEkdDE3NjM3NTk1MDMkajQyJGwwJGgw",
+    "category": "computer-science",
+    "price": "150.000,00 DZD",
+    "priceSub": "Become a full-stack web developer"
+  },
+  {
+    "id": 2,
+    "title": "Motion Design Lab",
+    "description": " Animez vos idées avec des effets de mouvement.",
+    "duration": "12 weeks",
+    "frequency": "4 hours/week",
+    "image": "https://images.pexels.com/photos/326501/pexels-photo-326501.jpeg?_gl=1*1z00a5u*_ga*MTI5MjE0Nzc0OC4xNzYzNzU2NTg3*_ga_8JE65Q40S6*czE3NjM4MDU3NjYkbzIkZzEkdDE3NjM4MDU3ODIkajQ0JGwwJGgw",
+    "price": "50.000,00 DZD",
+    "priceSub": "one-time payment · lifetime access",
+    "category": "Design"
+  },
+  {
+    "id": 3,
+    "title": "Bootcamp - Marketing Digital",
+    "description": "Maîtrisez les outils du marketing digital moderne.",
+    "duration": "16 weeks",
+    "frequency": "12 hours/week",
+    "image": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?_gl=1*rxdvcz*_ga*MTI5MjE0Nzc0OC4xNzYzNzU2NTg3*_ga_8JE65Q40S6*czE3NjM4MDU3NjYkbzIkZzEkdDE3NjM4MDU4MjQkajIkbDAkaDA.",
+    "price": "100.000,00 DZD",
+    "priceSub": "Become a marketing expert",
+    "category": "marketing"
+  },
+  {
+    "id": 4,
+    "title": "Scrum Master Training (PSM1)",
+    "description": "Master After Effects, Cinema 4D & cutting-edge 3D animation...",
+    "duration": "8 weeks",
+    "frequency": "3 classes/week",
+    "image": "https://images.pexels.com/photos/3194524/pexels-photo-3194524.jpeg?_gl=1*1lcm2f1*_ga*MTI5MjE0Nzc0OC4xNzYzNzU2NTg3*_ga_8JE65Q40S6*czE3NjM4MDU3NjYkbzIkZzEkdDE3NjM4MDU4NjQkajQ3JGwwJGgw",
+    "price": "100.000,00 DZD",
+    "priceSub": "one-time payment · lifetime access",
+    "category": "management"
+  },
+  {
+    "id": 5,
+    "title": "Bootcamp - cyber security",
+    "description": "Master After Effects, Cinema 4D & cutting-edge 3D animation...",
+    "duration": "8 weeks",
+    "frequency": "3 classes/week",
+    "image": "https://images.pexels.com/photos/4709289/pexels-photo-4709289.jpeg?_gl=1*1jef0uk*_ga*MTI5MjE0Nzc0OC4xNzYzNzU2NTg3*_ga_8JE65Q40S6*czE3NjM4MDU3NjYkbzIkZzEkdDE3NjM4MDU5MTckajU5JGwwJGgw",
+    "price": "170.000,00 DZD",
+    "priceSub": "one-time payment · lifetime access",
+    "category": "cyber security"
+  },
+  {
+    "id": 6,
+    "title": "Bootcamp - Data Science & AI",
+    "description": "Master After Effects, Cinema 4D & cutting-edge 3D animation...",
+    "duration": "8 weeks",
+    "frequency": "3 classes/week",
+    "image": "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?_gl=1*1288yt8*_ga*MTI5MjE0Nzc0OC4xNzYzNzU2NTg3*_ga_8JE65Q40S6*czE3NjM4MDU3NjYkbzIkZzEkdDE3NjM4MDU5NTkkajE3JGwwJGgw",
+    "price": "130.000,00 DZD",
+    "priceSub": "one-time payment · lifetime access",
+    "category": "data"
+  }
+]
